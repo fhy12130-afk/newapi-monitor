@@ -1,0 +1,31 @@
+{
+  "name": "newapi-monitor",
+  "version": "0.1.0",
+  "description": "Read-only New API subscription usage monitor.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fhy12130-afk/newapi-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fhy12130-afk/newapi-monitor/issues"
+  },
+  "homepage": "https://github.com/fhy12130-afk/newapi-monitor#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
